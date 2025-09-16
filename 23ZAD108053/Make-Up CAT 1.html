@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MYSELF </title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <style>
+        body {
+            
+            color: rgb(46, 10, 63); 
+            font-family: Arial, sans-serif; 
+            margin: 4; 
+            padding: 20px;
+        } 
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1> MY WEBSITE </h1>
+        
+    </header>
+
+    <hr>
+    <br>
+    <b> Hello and welcome to my virtual space! I'm Nahum Jepkemboi, and I'm excited to have you here.<br>
+         This website is a glimpse into my journey, passions, and the some things that make me who I am. </b>
+
+
+    <section>
+        <h2>Personal Details</h2>
+        <p><b>Name:</b> Jepkemboi Nahum </p>
+        <p><b>Place of Birth:</b> Kapsabet</p>
+        <p><b>Telephone:</b> 254708484636</p>
+        <p><b>Email:</b> nahum.jepkemboi@riarauniversity.ac.ke</p>
+        
+    </section>
+<hr>
+
+    <section>
+        <h2>Education Background</h2>
+        <p><b>BTEC Levele 3 Diploma in Information Technology </b><br>
+            Mpesa Foundation Academy, Graduation Year: May, 2022</p>
+
+        <p><b>Certificate in Information technology</b><br>
+            Riara University , Graduation Year: December 2022</p>
+        
+        <p><b>Currently pursuing Dimploma in Computer Science </b><br>
+            Riara University , Graduation Year: December, 2024</p>
+       
+    </section>
+<hr>
+
+    <section>
+        <h2>Hobbies and Interests</h2>
+        <p>I enjoy a diverse array of hobbies that enrich my life in various ways. One of my passions lies in the art of singing. Engaging in the dynamic world of hockey not only keeps me physically active but also instills a sense of teamwork and sportsmanship. Additionally, my involvement in scouting has provided me with invaluable lessons in leadership, outdoor skills, and community service. On the more technical side, coding serves as a creative outlet, allowing me to bring ideas to life through the language of technology. Each of these hobbies contributes uniquely to my personal growth, offering a balance between artistic expression, physical activity, leadership development, and the excitement of technological innovation. </p>
+        <div class="music">
+
+            I enjoy listening to music and my favorite song is <b>Nimekupata Yesu</b> 
+            
+            <audio controls>
+              <source src="Nimekupata Yesu, Ambassadors of Christ Choir Official video Album 11, 2015 (+250788790149).mp3" type="audio/mp3">
+            </audio>
+            
+          </div>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Outstanding Skills/Strengths</h2>
+        <p><b> Non-Technical Skills:</b><br>
+            <ol>
+                <li> <b> Teamwork - </b>I thrive in collaborative environments, listening to contribute positively to group dynamics and valuing diverse perspectives. I believe collective efforts yield superior results. </li> <br>
+   
+                <li> <b> Organization - </b> Organization is a cornerstone of my work ethic. Whether managing projects or daily tasks, I employ systematic approaches to enhance efficiency, ensuring every detail aligns with overarching goals.</li> <br>
+   
+                <li> <b> Time Management - </b>  With a keen sense of prioritization, I excel in managing time effectively. Adhering to deadlines while maintaining a high standard of work, I navigate through tasks with a focus on productivity and quality.</li> <br>
+   
+                <li> <b> Problem Solving - </b> I approach challenges as opportunities for growth. Analytical thinking together with a creative mindset, allows me to develop innovative solutions to problems. </li> <br>
+   
+                <li> <b> Adaptability - </b> I showcase adaptability as a key strength. This skill enables me to navigate change seamlessly, embracing new challenges with a positive and flexible mindset. </li> <br>
+   </ol>
+
+   <hr>
+
+        <p><b>Technical Skills:</b><br>
+            <ol>
+             <li> <b> Computer programming  - </b>My proficiency in computer programming enables me to craft efficient and innovative solutions, turning ideas into functional code.</li> <br>
+
+             <li> <b> Data analysis - </b> With a keen interest for data analysis, I navigate complex datasets to extract meaningful insights that inform strategic decision-making.</li> <br>
+
+             <li> <b> Cyber security - </b>  My dedication to cyber security ensures a vigilant defense against digital threats, safeguarding sensitive information and maintaining the integrity of systems. </li> <br>
+
+             <li> <b> Network security,  - </b> , I implement robust measures to fortify the interconnected infrastructure, fostering a resilient and secure technological environment.</li> <br>
+
+</ol>
+
+
+<h2>Visit <a href="https://www.credly.com/users/nahum-jepkemboi.3a8a90fe/badges" target="_blank"> <u> Credly account </u> </a> for more information.</h2>
+
+
+<hr>
+
+<script> 
+    // get the input field element
+var phoneNumberField = document.getElementById("phoneNumber");
+
+// add an event listener to the input field to listen for changes
+phoneNumberField.addEventListener("input", function() {
+// get the current value of the input field
+var phoneNumber = phoneNumberField.value;
+
+
+var phoneNumberPattern = "0700000000";
+
+// test the phone number against the pattern
+if (phoneNumberPattern.test(phoneNumber)) {
+// if the phone number matches the pattern, remove any error message
+phoneNumberField.setCustomValidity("");
+} else {
+// if the phone number does not match the pattern, display an error message
+phoneNumberField.setCustomValidity("Please enter a 10-digit phone number");
+}
+});
+  </script>
+
+
+</script>
+
+<div class="contact-me">
+    <br>
+    <h2>What do you think about my website ?  PLease give feedback.</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required> <br>
+  
+      <label for="Phone number">Phone number:</label>
+      <input type="number" id="Phone number" name="Phone number" required> <br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required> <br>
+  
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" required></textarea> <br>
+  
+      <input type="submit" value="Submit"> <br>
+      
+    </form>
+    </form>
+    <div id="thank-you-message">
+        <h3>Thank you for your feedback.</h3>
+    </div>
+
+  </div>
+</div>
+
+<script>
+    function showThankYou() {
+       
+        document.getElementById('feedback-form').style.display = 'none';
+
+        
+        document.getElementById('thank-you-message').style.display = 'block';
+    }
+</script>
+
+
+<hr>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Jepkemboi Nahum. All rights reserved.</p>
+
+        <div class="social-media-icons">
+
+            <i class="fa fa-facebook" aria-hidden="true"></i>   
+            <i class="fa fa-youtube" aria-hidden="true"></i>
+            <i class="fa fa-pinterest-p" aria-hidden="true"></i>
+            <i class="fa fa-twitter" aria-hidden="true"></i>
+
+
+
+    </footer>
+    </footer>
+
+</body>
+</html>
+
+
+
